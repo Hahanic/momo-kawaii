@@ -1,1 +1,75 @@
-@import './reset.css';
+@import "./reset.css";
+
+:root {
+  /* colors */
+  --momo-color-white: #ffffff;
+  --momo-color-black: #000000;
+  --colors: (
+    primary: #409eff,
+    success: #67c23a,
+    warning: #e6a23c,
+    danger: #f56c6c,
+    info: #909399
+  );
+  --momo-bg-color: #ffffff;
+  --momo-bg-color-page: #f2f3f5;
+  --momo-bg-color-overlay: #ffffff;
+  --momo-text-color-primary: #303133;
+  --momo-text-color-regular: #606266;
+  --momo-text-color-secondary: #909399;
+  --momo-text-color-placeholder: #a8abb2;
+  --momo-text-color-disabled: #c0c4cc;
+  --momo-border-color: #dcdfe6;
+  --momo-border-color-light: #e4e7ed;
+  --momo-border-color-lighter: #ebeef5;
+  --momo-border-color-extra-light: #f2f6fc;
+  --momo-border-color-dark: #d4d7de;
+  --momo-border-color-darker: #cdd0d6;
+  --momo-fill-color: #f0f2f5;
+  --momo-fill-color-light: #f5f7fa;
+  --momo-fill-color-lighter: #fafafa;
+  --momo-fill-color-extra-light: #fafcff;
+  --momo-fill-color-dark: #ebedf0;
+  --momo-fill-color-darker: #e6e8eb;
+  --momo-fill-color-blank: #ffffff;
+
+  @each $val, $color in var(--colors) {
+    --momo-color-$(val): $(color);
+    @for $i from 3 to 9 {
+      --momo-color-$(val)-light-$(i): mix(#fff, $(color), 0$ (i));
+    }
+    --momo-color-$(val)-dark-2: mix(#000, $(color), 0.2);
+  }
+
+  /* border */
+  --momo-border-width: 1px;
+  --momo-border-style: solid;
+  --momo-border-color-hover: var(--momo-text-color-disabled);
+  --momo-border: var(--momo-border-width) var(--momo-border-style)
+    var(--momo-border-color);
+  --momo-border-radius-base: 4px;
+  --momo-border-radius-small: 2px;
+  --momo-border-radius-round: 20px;
+  --momo-border-radius-circle: 100%;
+
+  /*font*/
+  --momo-font-size-extra-large: 20px;
+  --momo-font-size-large: 18px;
+  --momo-font-size-medium: 16px;
+  --momo-font-size-base: 14px;
+  --momo-font-size-small: 13px;
+  --momo-font-size-extra-small: 12px;
+  --momo-font-family: "Helvetica Neue", Helvetica, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft YaHei", "\5fae\8f6f\96c5\9ed1", Arial,
+    sans-serif;
+  --momo-font-weight-primary: 500;
+
+  /*disabled*/
+  --momo-disabled-bg-color: var(--momo-fill-color-light);
+  --momo-disabled-text-color: var(--momo-text-color-placeholder);
+  --momo-disabled-border-color: var(--momo-border-color-light);
+
+  /*animation*/
+  --momo-transition-duration: 0.4s;
+  --momo-transition-duration-fast: 0.2s;
+}

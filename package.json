@@ -5,9 +5,10 @@
   "main": "index.js",
   "scripts": {
     "dev": "pnpm --filter @momo-kawaii/play dev",
+    "storybook": "pnpm --filter @momo-kawaii/play storybook",
     "docs:dev": "pnpm --filter @momo-kawaii/docs dev",
     "docs:build": "pnpm --filter @momo-kawaii/docs build",
-    "test": "echo 'TODO'"
+    "test": "pnpm --filter @momo-kawaii/components test"
   },
   "keywords": [],
   "author": "",
@@ -20,6 +21,9 @@
     "@vitejs/plugin-vue": "^6.0.1",
     "@vitejs/plugin-vue-jsx": "^5.1.1",
     "@vue/tsconfig": "^0.8.1",
+    "@fortawesome/fontawesome-svg-core": "^7.0.1",
+    "@fortawesome/free-solid-svg-icons": "^7.0.1",
+    "@fortawesome/vue-fontawesome": "^3.1.2",
     "postcss-color-mix": "^1.1.0",
     "postcss-each": "^1.1.0",
     "postcss-each-variables": "^0.3.0",

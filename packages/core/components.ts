@@ -1,4 +1,4 @@
-import { MomoButton } from "@momo-kawaii/components";
+import { MomoButton, MomoIcon } from "@momo-kawaii/components";
 import { type Plugin } from "vue";
 
-export default [MomoButton] as Plugin[];
+export default [MomoButton, MomoIcon] as Plugin[];
